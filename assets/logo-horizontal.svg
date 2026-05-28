@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120">
+  <g transform="translate(20,24)">
+    <circle cx="8" cy="54" r="8" fill="none" stroke="#334A5E" stroke-width="5"/>
+    <path d="M20 54 H94 C114 54 118 14 140 14 H186" fill="none" stroke="#334A5E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M186 14 L168 4 V24 Z" fill="#2BA08F"/>
+  </g>
+  <line x1="235" y1="24" x2="235" y2="96" stroke="#D9E0E6" stroke-width="2"/>
+  <text x="260" y="56" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700" fill="#1F2933">OpenRoute</text>
+  <text x="262" y="86" font-family="'Source Sans 3', Arial, sans-serif" font-size="20" letter-spacing="3" fill="#334A5E">Government Services LLC</text>
+</svg>
